@@ -1,5 +1,5 @@
-
-
+<div align="center">
+  
 # UNIDAD 2
 ### ANÁLISIS DE LA LÓGICA SECUENCIAL CON DISEÑO CLÁSICO
 </div>
