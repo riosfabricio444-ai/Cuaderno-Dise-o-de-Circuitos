@@ -85,10 +85,5 @@ En los circuitos reales no todo ocurre de forma instantánea debido a los retard
 
 <img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/72ae515a-2fcb-4aaf-9c9c-bf0f14276b64" />
 
-### Generación de señal de reloj con el temporizador 555 en configuración astable
-El circuito integrado temporizador 555 en configuración astable funciona como un oscilador libre que no necesita una señal externa para dispararse, generando de forma continua una onda cuadrada en su salida. Mediante dos resistencias externas y un capacitor que se carga y descarga cíclicamente entre umbrales internos de voltaje, se controla tanto la frecuencia de oscilación como los tiempos en alto y en bajo, obteniendo así una señal de reloj práctica para pruebas y circuitos secuenciales.
 
-
-### Trazado del diagrama de tiempos de un latch SR ante una secuencia de entradas
-Trazar el diagrama de tiempos de un latch SR consiste en recorrer paso a paso una secuencia dada de valores para S y R sobre el eje temporal, evaluando en cada tramo qué acción corresponde (poner a 1, poner a 0, mantener el estado anterior o marcar condición prohibida) y dibujando la forma de onda resultante de la salida Q (y su complemento Q'). Este ejercicio permite comprobar cómo la salida depende no solo de la entrada actual, sino también de lo que el latch había memorizado en el instante anterior.
 
