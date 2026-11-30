@@ -1,4 +1,4 @@
-<div align="center">
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/289f0cff-fcfe-407f-88ee-956501bcec43" /><div align="center">
 
 # UNIDAD 2
 ### ANÁLISIS DE LA LÓGICA SECUENCIAL CON DISEÑO CLÁSICO
@@ -57,3 +57,40 @@ Al resolver un mismo problema lógico comparando ambas alternativas en el diseñ
 <img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/23740ee1-ff5a-4084-a613-8f33f4995d95" />
 
 
+
+## Semana 7: Análisis de la lógica Secuencial.
+
+### Circuito combinacional frente a la necesidad de memoria (ejemplo del pulsador alternante)
+Un circuito combinacional es aquel cuya salida depende exclusivamente de la combinación de entradas aplicada en ese instante, sin conservar ningún registro de lo ocurrido antes; por eso, si se quita la señal de entrada o se vuelve a aplicar la misma entrada, no sabe en qué estado estaba previamente. Al analizar qué le falta para recordar —usando el ejemplo de un pulsador que debe encender una luz al presionarse una vez y apagarla al presionarse la siguiente—, se evidencia que el circuito necesita guardar su estado actual para que cada nueva pulsación produzca el cambio opuesto respecto a lo que ya estaba encendido o apagado.
+
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/ee9c2f72-5206-4f66-8336-1d8072674ecf" />
+
+### Realimentación como mecanismo de memoria y estado prohibido
+La realimentación consiste en devolver la salida de una compuerta lógica hacia la entrada de otra (o de ella misma), creando un lazo cerrado que permite sostener un valor lógico (0 o 1) de manera estable incluso después de que la señal de activación desaparezca. Sin embargo, cuando en un circuito realimentado se activan simultáneamente entradas incompatibles que intentan forzar ambos estados opuestos a la vez (como activar Set y Reset al mismo tiempo en un latch básico), se produce el estado prohibido o no válido, en el cual la relación complementaria entre salidas se rompe y el comportamiento posterior se vuelve impredecible o ambiguo al retirar la orden.
+
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/27f61d23-a6c2-44c8-ab6e-efb66cc4adcb" />
+
+### Latch SR con compuertas NAND y NOR, y latch D
+El latch SR (Set-Reset) es el elemento básico de almacenamiento de 1 bit formado por dos compuertas cruzadas con realimentación: construido con compuertas NOR suele activarse con nivel alto (1), mientras que construido con compuertas NAND responde típicamente a señales activas en bajo (0), permitiendo fijar la salida en 1 (Set), reiniciarla en 0 (Reset), mantenerla o caer en condición prohibida. Para eliminar ese estado prohibido y evitar que ambas entradas se activen a la vez, surge el latch D (Data), que utiliza una sola entrada de datos (D) y una línea de control o habilitación: cuando está habilitado, la salida copia el valor de D, y cuando se deshabilita, congela y conserva ese dato de forma segura.
+
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/e177a81c-d72f-48f3-bd98-c77305cbbee4" />
+
+### Señal de reloj, diagrama de tiempos y ciclo de trabajo
+Una señal de reloj es una onda cuadrada periódica que alterna regularmente entre nivel alto (1) y nivel bajo (0) para sincronizar cuándo cambian o se leen los estados en un sistema secuencial. El diagrama de tiempos es la representación gráfica de cómo evolucionan las señales de entrada, reloj y salida a lo largo del eje horizontal del tiempo, permitiendo observar con precisión cada transición o cambio de nivel. El ciclo de trabajo (duty cycle) expresa el porcentaje de un período completo en el que la señal de reloj permanece en nivel alto (1) frente al tiempo total del ciclo, determinando la proporción de tiempo en que el pulso está activo.
+
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/895dcea1-e812-44d2-9f2e-4d31bf7c0f2a" />
+
+### Tiempos de establecimiento, mantenimiento y propagación
+En los circuitos reales no todo ocurre de forma instantánea debido a los retardos físicos de los transistores y compuertas. El tiempo de propagación es el retardo que transcurre desde que cambia una señal válida en la entrada o en el reloj hasta que ese cambio se refleja en la salida del circuito. El tiempo de establecimiento (setup time) es el intervalo mínimo previo al instante activo de control o reloj en el que los datos deben mantenerse estables antes de ser capturados, mientras que el tiempo de mantenimiento (hold time) es el intervalo mínimo posterior a ese instante durante el cual los datos deben seguir estables para que el circuito registre el valor sin errores.
+
+<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/72ae515a-2fcb-4aaf-9c9c-bf0f14276b64" />
+
+### Generación de señal de reloj con el temporizador 555 en configuración astable
+El circuito integrado temporizador 555 en configuración astable funciona como un oscilador libre que no necesita una señal externa para dispararse, generando de forma continua una onda cuadrada en su salida. Mediante dos resistencias externas y un capacitor que se carga y descarga cíclicamente entre umbrales internos de voltaje, se controla tanto la frecuencia de oscilación como los tiempos en alto y en bajo, obteniendo así una señal de reloj práctica para pruebas y circuitos secuenciales.
+
+
+### Trazado del diagrama de tiempos de un latch SR ante una secuencia de entradas
+Trazar el diagrama de tiempos de un latch SR consiste en recorrer paso a paso una secuencia dada de valores para S y R sobre el eje temporal, evaluando en cada tramo qué acción corresponde (poner a 1, poner a 0, mantener el estado anterior o marcar condición prohibida) y dibujando la forma de onda resultante de la salida Q (y su complemento Q'). Este ejercicio permite comprobar cómo la salida depende no solo de la entrada actual, sino también de lo que el latch había memorizado en el instante anterior.
+
+### Taller de construcción de diagramas de tiempo y determinación de estados lógicos
+En el taller práctico se aplican estos conceptos para construir diagramas de tiempos completos a partir de secuencias de control y determinar los estados lógicos de las señales en distintos instantes de operación. De este modo se conecta la teoría de la memoria y la temporización con el análisis real de circuitos secuenciales, verificando cómo evolucionan los estados y cómo se comportan las señales frente a cambios de entrada o pulsos de control.   Cuando quieras, dime qué número de imagen quieres que te genere.
