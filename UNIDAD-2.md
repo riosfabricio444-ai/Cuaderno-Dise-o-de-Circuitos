@@ -1,7 +1,7 @@
 <div align="center">
 
 # UNIDAD 2
-### Análisis de lógica combinacional con diseño clásico
+### ANÁLISIS DE LA LÓGICA SECUENCIAL CON DISEÑO CLÁSICO
 </div>
 
 ---
