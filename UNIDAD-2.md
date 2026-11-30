@@ -54,5 +54,6 @@ Cuando se requiere implementar una función lógica que depende de tres variable
 ### Comparación entre la solución con compuertas y la solución con multiplexor
 Al resolver un mismo problema lógico comparando ambas alternativas en el diseño con bloques funcionales, se observa una clara diferencia práctica: la solución con compuertas lógicas (AND, OR, NOT) requiere simplificar la expresión previamente y genera un cableado irregular que depende de cada función específica, aunque puede usar menos componentes si la función es muy sencilla. En cambio, la solución con multiplexor elimina el trabajo de minimización, ofrece una estructura uniforme y modular directamente desde la tabla de verdad y permite modificar toda la función lógica con solo reasignar los valores 0 y 1 en las entradas del selector, aunque emplee un bloque completo incluso para funciones simples.
 
-![Uploading image.png…]()
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/23740ee1-ff5a-4084-a613-8f33f4995d95" />
+
 
