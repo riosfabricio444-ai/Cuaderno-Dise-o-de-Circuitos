@@ -1,4 +1,4 @@
-<img width="1408" height="768" alt="image" src="https://github.com/user-attachments/assets/289f0cff-fcfe-407f-88ee-956501bcec43" /><div align="center">
+
 
 # UNIDAD 2
 ### ANÁLISIS DE LA LÓGICA SECUENCIAL CON DISEÑO CLÁSICO
