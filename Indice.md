@@ -11,7 +11,7 @@
 | **UNIDAD 2** | Completado ✅ | [Ingresar 📂](UNIDAD-2.md)  [Ingresar 📂](Semana-8.md)|
 | **UNIDAD 3** | Bloqueado 🔒 | Bloqueado 🔒 |
 | **CONCLUSIONES** | Completado ✅ | [Ingresar 📂](Conclusiones.md) |
-| **DECLARACIÓN DE IA** | Completado ✅ | [Ingresar 📂](Conclusiones.md) |
+| **DECLARACIÓN DE IA** | Completado ✅ | [Ingresar 📂](Declaracion-IA.md) |
 
 <br>
 
