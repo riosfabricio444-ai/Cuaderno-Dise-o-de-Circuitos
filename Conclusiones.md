@@ -18,13 +18,13 @@
 - Analicé y simulé el funcionamiento interno de los circuitos aritméticos fundamentales, desde semisumadores hasta sumadores completos de 4 bits y restadores basados en complemento a dos. 
 
 **Semana 5**
-Al estudiar multiplexores, demultiplexores, codificadores, decodificadores y displays de siete segmentos entendí cómo se organiza, dirige y traduce la información binaria para que un sistema digital sea funcional y legible, y cómo implementar funciones lógicas con multiplexores me permite resolver un diseño de forma más directa y estructurada a partir de una tabla de verdad, evitando armar redes de compuertas más complejas.
+- Al estudiar multiplexores, demultiplexores, codificadores, decodificadores y displays de siete segmentos entendí cómo se organiza, dirige y traduce la información binaria para que un sistema digital sea funcional y legible, y cómo implementar funciones lógicas con multiplexores me permite resolver un diseño de forma más directa y estructurada a partir de una tabla de verdad, evitando armar redes de compuertas más complejas.
 
 **Semana 7**
---En este tema aprendí a analizar cómo evoluciona un circuito con memoria a lo largo del tiempo según su estado actual, sus entradas y la secuencia del reloj, apoyándome en tablas, diagramas y ecuaciones para verificar su funcionamiento y detectar posibles fallos o transiciones no deseadas antes de llevarlo a la práctica.
+- En este tema aprendí a analizar cómo evoluciona un circuito con memoria a lo largo del tiempo según su estado actual, sus entradas y la secuencia del reloj, apoyándome en tablas, diagramas y ecuaciones para verificar su funcionamiento y detectar posibles fallos o transiciones no deseadas antes de llevarlo a la práctica.
 
 **Semana 8**
--Con este tema comprendí cómo los flip-flops disparados por flanco (D, JK y T) y las entradas asíncronas permiten que un circuito secuencial cambie de estado de forma ordenada y segura, sincronizando las transiciones con el reloj para evitar errores y dando un control inmediato cuando necesito inicializar o reiniciar el sistema. Además, trabajar con las tablas característica y de excitación me ayudó a conectar la teoría con el diseño práctico, ya que la característica me sirve para analizar y comprobar cómo se comporta un circuito, mientras que la de excitación me guía para definir qué entradas necesito aplicar y aprovechar las condiciones indiferentes (X) al simplificar la lógica.
+- Con este tema comprendí cómo los flip-flops disparados por flanco (D, JK y T) y las entradas asíncronas permiten que un circuito secuencial cambie de estado de forma ordenada y segura, sincronizando las transiciones con el reloj para evitar errores y dando un control inmediato cuando necesito inicializar o reiniciar el sistema. Además, trabajar con las tablas característica y de excitación me ayudó a conectar la teoría con el diseño práctico, ya que la característica me sirve para analizar y comprobar cómo se comporta un circuito, mientras que la de excitación me guía para definir qué entradas necesito aplicar y aprovechar las condiciones indiferentes (X) al simplificar la lógica.
 
 --
   <p align="center">
