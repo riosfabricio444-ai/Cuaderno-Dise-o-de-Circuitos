@@ -1,6 +1,9 @@
+<div align="center">
 
-# Semana 8
+# SEMANA 8:
+## Flip-flops disparados por flanco: D, JK y T. Entradas asíncronas. Tablas característica y deexcitación.
 
+</div>
 
 ### Flip-flop D disparado por flanco
 Es un circuito secuencial biestable síncrono que funciona como la unidad fundamental de almacenamiento temporal de un bit y de sincronización dentro de los sistemas digitales modernos. A diferencia de los latches sensibles al nivel que mantienen una ventana abierta mientras su señal de control está activa y permiten que los cambios en la entrada pasen o afecten la salida durante ese lapso, un flip-flop disparado por flanco (edge-triggered) permanece insensible a las variaciones de su entrada de datos D durante casi todo el ciclo y solo muestrea y transfiere ese valor hacia la salida Q en el instante exacto en que la señal de reloj (CLK) experimenta una transición definida, ya sea un flanco de subida (0 \1 ) o un flanco de bajada (1 \  0). Para que esta captura ocurra de manera limpia y segura, sin que el circuito quede atrapado en un estado intermedio o indeciso entre 0 y 1 conocido como metaestabilidad, la señal en la entrada D debe mantenerse estable durante un intervalo previo al flanco activo llamado tiempo de establecimiento (setup time, t_su) y durante un intervalo posterior llamado tiempo de retención (hold time, t_h); una vez superado el flanco, la salida tarda un pequeño tiempo de propagación (t_pd) en mostrar el nuevo estado. Al condicionar el cambio de estado a un instante preciso del reloj, este flip-flop evita que los retardos desiguales de distintos caminos combinacionales provoquen carreras de señales (race conditions) o parpadeos indeseados, lo que lo convierte en el bloque esencial para construir registros de datos, registros de desplazamiento, bancos de registros en procesadores, etapas de pipeline y circuitos de sincronización entre señales.
